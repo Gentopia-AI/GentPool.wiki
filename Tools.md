@@ -33,8 +33,6 @@ A list of tools available
 
 **Location:** [arixv_search.ArxivSearch](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/arxiv_search.py#L6)
 
-**Setup:** *pip install arxiv*
-
 
 ## <span id="calculator">calculator</span>
 **Description:** A calculator that can compute arithmetic expressions. Useful when you need to perform math calculations. The input should be a mathematical expression.
@@ -61,15 +59,19 @@ A list of tools available
 
 **Location:** [google_search.GoogleSearch](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/google_search.py#L8)
 
+
 ## <span id="text_to_speech">text_to_speech</span>
 **Description:** Convert input texts into a speech audio
 
 **Location:** [gradio.TTS](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L8)
 
+
 ## <span id="text_to_image">text_to_image</span>
 **Description:** Generate an image based on the input prompt
 
 **Location:** [gradio.TextToImage](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L47)
+
+
 
 ## <span id="text_to_video">text_to_video</span>
 **Description:** Generate a video based on the input prompt
