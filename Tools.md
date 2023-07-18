@@ -20,11 +20,11 @@ A list of tools available
 | [search_doc](#search_doc) | search for the most relevant text chunk in a document | No |
 | [shell](#shell) | Execute bash commands and returns the output | No |
 | [summarize](#summarize) | Summarize a long text | No |
-| [get_today_weather](#get_today_weather) | Get the current weather information for a given location | Yes |
-| [get_future_weather](#get_today_weather) | Get the weather information in the upcoming days for a given location | Yes |
+| [get_today_weather](#get_today_weather) | Get the current weather information for a given location | [Yes](https://www.weatherapi.com/) |
+| [get_future_weather](#get_today_weather) | Get the weather information in the upcoming days for a given location | [Yes](https://www.weatherapi.com/) |
 | [web_page](#web_page) | Get web content from a given url | No |
 | [wikipedia](#wikipedia) | Search relevant results from Wikipedia | No |
-| [wolfram_alpha](#wolfram_alpha) | A WolframAlpha engine for solving algebraic equations | Yes |
+| [wolfram_alpha](#wolfram_alpha) | A WolframAlpha engine for solving algebraic equations | [Yes](https://products.wolframalpha.com/api/) |
 
 ***
 
@@ -33,6 +33,7 @@ A list of tools available
 
 **Location:** [arixv_search.ArxivSearch](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/arxiv_search.py#L6)
 
+**Setup:** *pip install arxiv*
 
 
 ## <span id="calculator">calculator</span>
@@ -78,7 +79,7 @@ A list of tools available
 **Location:** [gradio.ImageCaption](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L34)
 
 ## <span id="speech_to_text">speech_to_text</span>
-**Description:** Transcribing a speech audio into a text transcript.
+**Description:** Transcribing speech audio into a text transcript.
 **Location:** [gradio.AudioToText](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L73C7-L73C18)
 
 ## <span id="image_to_text">image_to_text</span>
