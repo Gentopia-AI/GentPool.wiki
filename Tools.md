@@ -24,18 +24,13 @@ A list of tools available
 | [get_future_weather](#get_today_weather) | Get the weather information in the upcoming days for a given location | Yes |
 | [web_page](#web_page) | Get web content from a given url | No |
 | [wikipedia](#wikipedia) | Search relevant results from Wikipedia | No |
-| [wolfram_alpha](#wolfram_alpha) | a WolframAlpha engine for solving algebraic equations | Yes |
+| [wolfram_alpha](#wolfram_alpha) | A WolframAlpha engine for solving algebraic equations | Yes |
 
-
-
-
+***
 
 ## <span id="arxiv_search">arxiv_search</span>
-
-
-**Description:** Search papers from arxiv.org.
-The input should be a search query.
-**
+**Description:** Search engine from arxiv.org. It returns several relevant paper titles, authors, and short summary. Input should be a search query.
+****
 
 
 ## 
