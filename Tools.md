@@ -4,8 +4,8 @@ A list of tools available
 
 | Tool | Description | Use API_KEY ? |
 |---|---|---|
-|[arxiv_search](#arxiv_search) |  |  |
-| [bing_search](#bing_search) |  |  |
+|[arxiv_search](#arxiv_search) | Search 3 most relevant research papers from arxiv.org | No |
+| [bing_search](#bing_search) | Search 3 most relevant web results from bing.com | Yes |
 | [calculator](#calculator) |  |  |
 | [code_interpreter](#code_interpreter) |  |  |
 | [file_operation](#file_operation) |  |  |
