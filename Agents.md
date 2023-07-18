@@ -1,4 +1,6 @@
 ## Mathria
+`Description` A math agent capable of solving simple numerical math problems
+
 `Work dir` Gentpool
 
 `Location` gentpool/pool/mathria
