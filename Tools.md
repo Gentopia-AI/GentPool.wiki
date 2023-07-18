@@ -30,15 +30,51 @@ A list of tools available
 
 ## <span id="arxiv_search">arxiv_search</span>
 **Description:** Search engine from arxiv.org. It returns several relevant paper titles, authors, and short summaries. The input should be a search query.
-**Location:** Gentopia/gentopia/tools/arxiv_search.ArxivSearch
+
+**Location:** [arixv_search.ArxivSearch](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/arxiv_search.py#L6)
 
 
 
 ## <span id="calculator">calculator</span>
 **Description:** A calculator that can compute arithmetic expressions. Useful when you need to perform math calculations. The input should be a mathematical expression.
 
+**Location:** [calculator.Calculator](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/calculator.py#L29)
 
 ## <span id="code_interpreter">code_interpreter</span>
 **Description:** Execute Python codes. The input is a string containing Python codes.
 
-## <span id="code_interpreter">code_interpreter</span>
+**Location:** [code_interpreter.PythonCodeInterpreter](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/code_interpreter.py#L32)
+
+## <span id="write_file">write_file</span>
+**Description:** Write strings to a file in hardisk. The inputs are file_path and a text string.
+**Location:** [file_operation.WriteFile](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/file_operation.py#L12)
+
+## <span id="read_file">read_file</span>
+**Description:** Read a file from hardisk. The input is file_path.
+**Location:** [file_operation.ReadFile](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/file_operation.py#L42)
+
+## <span id="google_search">google_search</span>
+**Description:** Search results from Google. The input is a search query.
+**Location:** [google_search.GoogleSearch](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/google_search.py#L8)
+
+## <span id="text_to_speech">text_to_speech</span>
+**Description:** Convert input texts into a speech audio
+**Location:** [gradio.TTS](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L8)
+
+## <span id="text_to_image">text_to_image</span>
+**Description:** Generate an image based on the input prompt
+**Location:** [gradio.TextToImage](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L47)
+
+## <span id="text_to_video">text_to_video</span>
+**Description:** Generate a video based on the input prompt
+**Location:** [gradio.TextToVideo](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L60)
+
+## <span id="visual_question_answer">visual_question_answer</span>
+**Description:** Answer a question based on a given image
+**Location:** [gradio.VisualQA](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L21)
+
+## <span id="image_caption">image_caption</span>
+**Description:** Generating a caption for a given image
+**Location:** [gradio.VisualQA](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L34)
+
+
