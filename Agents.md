@@ -1,6 +1,7 @@
 Mathria
 
 # Quick Setup
+```
 cd GentPool
 ./create_agent mathria
 cd gentpool/pool/mathria
@@ -33,3 +34,4 @@ Thought:{agent_scratchpad}
     """
 )
 EOF
+```
