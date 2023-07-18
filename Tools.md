@@ -2,22 +2,22 @@ A list of tools available
 
 ***
 
-| Tool | Description | API_KEY |
+| Tool | Description | Use API_KEY ? |
 |---|---|---|
 |[arxiv_search](#arxiv_search) |  |  |
-| bing_search |  |  |
-| calculator |  |  |
-| code_interpreter |  |  |
-| file_operation |  |  |
-| google_search |  |  |
-| gradio |  |  |
-| search_doc |  |  |
-| shell |  |  |
-| summarize |  |  |
-| weather |  |  |
-| web_page |  |  |
-| wikipedia |  |  |
-| wolfram_alpha |  |  |
+| [bing_search](#bing_search) |  |  |
+| [calculator](#calculator) |  |  |
+| [code_interpreter](#code_interpreter) |  |  |
+| [file_operation](#file_operation) |  |  |
+| [google_search](#google_search) |  |  |
+| [gradio](#gradio) |  |  |
+| [search_doc](#search_doc) |  |  |
+| [shell](#shell) |  |  |
+| [summarize](#summarize) |  |  |
+| [weather](#weather) |  |  |
+| [web_page](#web_page) |  |  |
+| [wikipedia](#wikipedia) |  |  |
+| [wolfram_alpha](#wolfram_alpha) |  |  |
 
 
 
