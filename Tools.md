@@ -29,8 +29,16 @@ A list of tools available
 ***
 
 ## <span id="arxiv_search">arxiv_search</span>
-**Description:** Search engine from arxiv.org. It returns several relevant paper titles, authors, and short summary. Input should be a search query.
-****
+**Description:** Search engine from arxiv.org. It returns several relevant paper titles, authors, and short summaries. The input should be a search query.
+**Location:** Gentopia/gentopia/tools/arxiv_search.ArxivSearch
 
 
-## 
+
+## <span id="calculator">calculator</span>
+**Description:** A calculator that can compute arithmetic expressions. Useful when you need to perform math calculations. The input should be a mathematical expression.
+
+
+## <span id="code_interpreter">code_interpreter</span>
+**Description:** Execute Python codes. The input is a string containing Python codes.
+
+## <span id="code_interpreter">code_interpreter</span>
