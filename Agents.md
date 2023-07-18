@@ -1,37 +1,8 @@
-Mathria
+## Mathria
+`Work dir`: Gentpool
 
-# Quick Setup
-```
-cd GentPool
-./create_agent mathria
-cd gentpool/pool/mathria
-cat <<EOF >gentpool/pool/mathria/prompt.py
-from gentopia.prompt import PromptTemplate
+`Location`: gentpool/pool/mathria
 
-ZeroShotReactPrompt = PromptTemplate(
-    input_variables=["instruction", "agent_scratchpad", "tool_names", "tool_description"],
-    template="""Answer the following questions as best you can. You have access to the following tools:
-{tool_description}.
-Use the following format:
+`How to run`: python assemble.py mathria
 
-Question: the input question you must answer
-Thought: you should always think about what to do
-
-Action: the action to take, should be one of [{tool_names}]
-
-Action Input: the input to the action
-
-Observation: the result of the action
-
-... (this Thought/Action/Action Input/Observation can repeat N times)
-#Thought: I now know the final answer
-Final Answer: the final answer to the original input question
-
-Begin! After each Action Input.
-
-Question: {instruction}
-Thought:{agent_scratchpad}
-    """
-)
-EOF
-```
+`Test example`: The Kwik-e-Tax Center charges $50 for a federal return, $30 for a state return, and $80 for quarterly business taxes. If they sell 60 federal returns, 20 state returns, and 10 quarterly returns in one day, what was their total revenue for the day?
