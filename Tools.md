@@ -10,14 +10,21 @@ A list of tools available
 | [write_file](#write_file) | Write strings to a file in the local hardisk | No |
 | [read_file](#read_file) | Read strings from a existing file in the local hardisk | No |
 | [google_search](#google_search) | Search relevant results from google.com | No |
-| [gradio](#gradio) |  |  |
-| [search_doc](#search_doc) |  |  |
-| [shell](#shell) |  |  |
-| [summarize](#summarize) |  |  |
-| [weather](#weather) |  |  |
-| [web_page](#web_page) |  |  |
-| [wikipedia](#wikipedia) |  |  |
-| [wolfram_alpha](#wolfram_alpha) |  |  |
+| [text_to_speech](#text_to_speech) | Convert text into speech | No |
+| [text_to_image](#text_to_image) | Generate images based on input prompts | No |
+| [text_to_video](#text_to_video) | Generate videos based on input prompts | No |
+| [visual_question_answer](#visual_question_answer) | Answer a question based on a given image | No |
+| [image_caption](#image_caption) | Generate a caption for a given image | No |
+| [speech_to_text](#speech_to_text) | Transcribe a speech audio into texts | No |
+| [image_to_text](#image_to_text) | Generate a prompt for StableDiffusion that matches the input image | No |
+| [search_doc](#search_doc) | search for the most relevant text chunk in a document | No |
+| [shell](#shell) | Execute bash commands and returns the output | No |
+| [summarize](#summarize) | Summarize a long text | No |
+| [get_today_weather](#get_today_weather) | Get the current weather information for a given location | Yes |
+| [get_future_weather](#get_today_weather) | Get the weather information in the upcoming days for a given location | Yes |
+| [web_page](#web_page) | Get web content from a given url | No |
+| [wikipedia](#wikipedia) | Search relevant results from Wikipedia | No |
+| [wolfram_alpha](#wolfram_alpha) | a WolframAlpha engine for solving algebraic equations | Yes |
 
 
 
