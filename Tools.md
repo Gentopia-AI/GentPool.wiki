@@ -13,7 +13,6 @@ A list of tools available
 | [text_to_speech](#text_to_speech) | Convert text into speech | No |
 | [text_to_image](#text_to_image) | Generate images based on input prompts | No |
 | [text_to_video](#text_to_video) | Generate videos based on input prompts | No |
-| [visual_question_answer](#visual_question_answer) | Answer a question based on a given image | No |
 | [image_caption](#image_caption) | Generate a caption for a given image | No |
 | [speech_to_text](#speech_to_text) | Transcribe a speech audio into texts | No |
 | [image_to_text](#image_to_text) | Generate a prompt for StableDiffusion that matches the input image | No |
@@ -155,22 +154,10 @@ the image file saved into: ~/Downloads/prompt/Gentopia-AI/Gentopia/gentopia/tool
 
 **Location:** [gradio.TextToVideo](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L60)
 
-**Example:** `an asian student wearing a black t-shirt`
+**Example:** `an Asian student wearing a black t-shirt`
 ```
 the video file saved into: /var/folders/xv/d1zbl5b50p58ttlb7bh655340000gn/T/tmphsmt6somlfgw_496.mp4
 ```
-
-## <span id="visual_question_answer">visual_question_answer</span>
-**Description:** Answer a question based on a given image
-
-**Location:** [gradio.VisualQA](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L21)
-
-**Example:** `VisualQA()._run("tools/image.jpg", "what does the image contain ?")`
-```
-
-```
-
-
 
 
 ## <span id="image_caption">image_caption</span>
@@ -178,50 +165,118 @@ the video file saved into: /var/folders/xv/d1zbl5b50p58ttlb7bh655340000gn/T/tmph
 
 **Location:** [gradio.ImageCaption](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L34)
 
-## <span id="speech_to_text">speech_to_text</span>
-**Description:** Transcribing speech audio into a text transcript.
+**Example:** `ImageCaption()._run("images.jpeg")`
 
-**Location:** [gradio.AudioToText](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L73C7-L73C18)
+![](http://www.shadowsphotography.co/wp-content/uploads/2017/12/photography-01-800x400.jpg)
+
+```
+a man sitting on a rock taking a picture with his camera
+```
+
 
 ## <span id="image_to_text">image_to_text</span>
 **Description:** Generate a prompt for StableDiffusion that matches the input image
 
 **Location:** [gradio.ImageToPrompt](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L86)
 
+**Example:** `ImageToPrompt()._run("images.jpeg")`
+
+![](http://www.shadowsphotography.co/wp-content/uploads/2017/12/photography-01-800x400.jpg)
+
+```
+("a man sitting on top of a rock holding a camera, enterprise workflow engine, photo blurring, nature landscape, canon dslr, images on the sales website, expectation of adventure, over the shoulder point of view, photo model, connecting life, website banner, travellers, bird on his shoulder, by David G. Sorensen, smartphone photography, visa pour l'image", {'visible': True, '__type__': 'update'}, {'visible': True, '__type__': 'update'}, {'visible': True, '__type__': 'update'})
+```
+
+
 ## <span id="search_doc">search_doc</span>
 **Description:** Search for the most relevant text chunk in a document
 
 **Location:** [search_doc.SearchDoc](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/search_doc.py#L12)
+
+**Example:** TODO
+
 
 ## <span id="shell">shell</span>
 **Description:** Execute bash commands and returns the output.
 
 **Location:** [bash.RunShell](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/shell.py#L136)
 
-## <span id="summarize">summarize</span>
-**Description:** Summarize a long text into a short one
+**Example:** `RunShell()._run("mkdir -p test/hello")`
 
-**Location:** [Not available]()
 
 ## <span id="get_today_weather">get_today_weather</span>
 **Description:** Get the current weather information for a given location
 
 **Location:** [weather.GetTodayWeather](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/weather.py#L14)
 
+**Example:** `GetTodayWeather()._run("San francisco")`
+```
+Today's weather report for San Francisco is:
+overall: Overcast,
+name: San Francisco,
+region: California,
+country: United States of America,
+localtime: 2023-07-20 10:10,
+temperature: 15.0(C), 59.0(F),
+percipitation: 0.0(mm), 0.0(inch),
+pressure: 1017.0(milibar),
+humidity: 87,
+cloud: 100,
+body temperature: 15.3(C), 59.5(F),
+wind speed: 7.2(kph), 4.5(mph),
+visibility: 16.0(km), 9.0(miles),
+UV index: 3.0,
+```
+
+
 ## <span id="get_future_weather">get_future_weather</span>
 **Description:** Get the weather information in the upcoming days for a given location
 
 **Location:** [weather.GetFutureWeather](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/weather.py#L54)
+
+**Example:** `GetFutureWeather()._run("San francisco",2)`
+```
+The weather forecast for San francisco at 2 days later is:
+over all weather: Sunny,
+max temperature: 21.8(C), 71.2(F),
+min temperature: 11.3(C), 52.3(F),
+average temperature: 15.5(C), 59.8(F),
+max wind speed: 16.9(kph), 10.5(mph),
+total precipitation: 0.0(mm), 0.0(inch),
+will rain today: 0,
+chance of rain: 0,
+total snow: 0.0(cm),
+will snow today: 0,
+chance of snow: 0,
+average visibility: 10.0(km), 6.0(miles),
+average humidity: 81.0,
+UV index: 5.0,
+sunrise time: 06:04 AM,
+sunset time: 08:27 PM,
+moonrise time: 09:38 AM,
+moonset time: 10:56 PM,
+```
+
 
 ## <span id="web_page">web_page</span>
 **Description:** Get web content from a given url
 
 **Location:** [web_page.WebPage](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/web_page.py#L9)
 
+**Example:** `WebPage()._run("https://www.bbc.com/")`
+```
+BBC - Homepage HomepageAccessibility linksSkip to contentAccessibility HelpBBC AccountNotificationsHomeNewsSportWeatheriPlayerSoundsBitesizeCBeebiesCBBCFoodHomeNewsSportReelWorklifeTravelFutureCultureTVWeatherSoundsMore menu Search BBC Search BBC HomeNewsSportWeatheriPlayerSoundsBitesizeCBeebiesCBBCFoodHomeNewsSportReelWorklifeTravelFutureCultureTVWeatherSoundsClose menu BBC Homepage Outrage after women paraded naked by mob in India PM Narendra Modi said the assault in Manipur state had "shamed" the country. India Outrage after women paraded naked by mob in India 'We have no more room,' NYC mayor tells migrants US 'We have no more room,' NYC mayor tells migrants Jury awards girl $800,000 for chicken McNugget burn US Jury awards girl $800,000 for chicken McNugget burn Where Oppenheimer escaped his legacy Travel Where Oppenheimer escaped his legacy Can Barbie's Ryan Gosling win an Oscar? Culture Can Barbie's Ryan Gosling win an Oscar? News N Korea 'not returning US calls' on missing soldier The US has reached out to the North, but there is still no word on the whereabouts of Travis King. Asia N Korea 'not returning US calls' on missing soldier Wheat prices soar after Russia threatens ships Russia announces it will treat ships heading for Ukrainian ports as potential military targets. Europe Wheat prices soar after Russia threatens ships Iraq expels Swedish envoy as Quran row escalates The ambassador is told to leave amid protests that began over the burning of a Quran in Stockholm. Middle East Iraq expels Swedish envoy as Quran row escalates Sport Ashes: Root bowled for 84 to leave England 351-4 Follow live text, Test Match Special commentary and in-play clips from the second day of the fourth Ashes Test between England and Australia at Emirates Old Trafford. Cricket Ashes: Root bowled for 84 to leave England 351-4 The Open round one: Rahm level, McIlroy one over, Fleetwood leads Follow Radio 5 Live coverage and text updates from the first round of the Open Championship at Royal Liverpool. Golf The Open round one: Rahm level, McIlroy one over, Fleetwood leads 'Goosebumps' - New Zealand and Australia's night of emotion New Zealand's players had tears in their eyes after defeating Norway in the opening game of the 2023 Women's World Cup - while Australia's own winning feeling was one of relief. Football 'Goosebumps' - New Zealand and Australia's night of emotion Artificial Intelligence Artist's work copied by AI more times than Picasso Greg Rutkowski is among the artists calling for more protection from artificial intelligence tools UK Artist's work copied by AI more times than Picasso The three job categories safe from AI AI will be able to replace some workers – but computers won't overtake all Worklife The three job categories safe from AI The dead Hollywood stars still working Artificial intelligence is giving some celebrities a new kind of immortality Future The dead Hollywood stars still working Singapore Weather Edit                  Thu 26°C      Fri 31°C 25°C      Sat 32°C 24°C      Sun 31°C 24°C                              Visit Reel            The most amazing videos from the BBC             The age of the Universe might be drastically wrong                The dark history of Denmark's room of 10,000 brains                The unexpected link between a sexy doll and an atomic bomb Asia News Xi meets Kissinger as US seeks to defrost China ties The 100-year-old diplomat's surprise trip to Beijing follows a flurry of visits by US officials. China Xi meets Kissinger as US seeks to defrost China ties New Zealand mourns shooting deaths before World Cup Police are investigating how the 24-year-old suspect evaded the nation's strict gun control laws. Asia New Zealand mourns shooting deaths before World Cup India bans rice shipments to curb price rises The country has struggling with a surge in food prices after bad weather damaged crops. Business India bans rice shipments to curb price rises Women's World Cup: Co-hosts New Zealand stun Norway in opener - reaction Reaction as New Zealand claim superb win over Norway in the...
+```
+
 ## <span id="wikipedia">wikipedia</span>
 **Description:** Search relevant results from Wikipedia
 
 **Location:** [wikipedia.Wikipedia](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/wikipedia.py#L40)
+
+**Example:** ``
+```
+
+```
 
 ## <span id="wolfram_alpha">wolfram_alpha</span>
 **Description:** A WolframAlpha engine for solving algebraic equations
