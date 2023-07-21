@@ -295,4 +295,8 @@ BBC - Homepage HomepageAccessibility linksSkip to contentAccessibility HelpBBC A
 
 **Location:** [wolfram_alpha.WolframAlpha](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/wolfram_alpha.py#L28)
 
+**Example:** `WolframAlpha()._run("x + y = 6; x*y = 9")`
+```
+x = 3, y = 3
+```
 
