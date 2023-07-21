@@ -133,6 +133,11 @@ SearchResult(url=https://inseego.com/resources/5g-glossary/what-is-mmtc/, title=
 **Location:** [gradio.TTS](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L8)
 
 **Example:** `TTS()._run("Please surprise me and speak in whatever voice you enjoy. Vielen Dank und Gesundheit!")`
+
+
+https://github.com/Gentopia-AI/GentPool/assets/33644307/bc9886e6-e024-4771-99a9-fd71c545e1c7
+
+
 ```
 the audio file saved into: /var/folders/xv/d1zbl5b50p58ttlb7bh655340000gn/T/tmpl2_vozq_bklfm9yd.wav
 ```
@@ -143,7 +148,7 @@ the audio file saved into: /var/folders/xv/d1zbl5b50p58ttlb7bh655340000gn/T/tmpl
 
 **Location:** [gradio.TextToImage](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L47)
 
-**Example:** `TextToImage()._run("an asian student wearing a black t-shirt")`
+**Example:** `TextToImage()._run("""a man sitting on top of a rock holding a camera, enterprise workflow engine, photo blurring, nature landscape, canon dslr, images on the sales website, expectation of adventure, over the shoulder point of view, photo model, connecting life, website banner, travellers, bird on his shoulder, by David G. Sorensen, smartphone photography, visa pour l'image""")`
 ![](https://i.ibb.co/fQsyNK8/tmp2dc9xpm5.jpg)
 ```
 the image file saved into: ~/Downloads/prompt/Gentopia-AI/Gentopia/gentopia/tools/c45fc4a8-af17-4d04-8d56-3e6ea6eea3d9/tmp71ynw3ir.jpg
@@ -155,12 +160,16 @@ the image file saved into: ~/Downloads/prompt/Gentopia-AI/Gentopia/gentopia/tool
 
 **Location:** [gradio.TextToVideo](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/gradio.py#L60)
 
-**Example:** `an Asian student wearing a black t-shirt`
-<video src="https://user-images.githubusercontent.com/169707/126715420-991ad821-9ac8-4b66-b79e-e0966e0f3a89.mp4" controls="controls" style="max-width: 730px;">
-</video>
+**Example:** `TextToVideo()._run(""a man sitting on top of a rock holding a camera, enterprise workflow engine, photo blurring, nature landscape, canon dslr, images on the sales website, expectation of adventure, over the shoulder point of view, photo model, connecting life, website banner, travellers, bird on his shoulder, by David G. Sorensen, smartphone photography, visa pour l'image""")`
+
+https://github.com/Gentopia-AI/GentPool/assets/33644307/196579ab-3b7d-461e-b158-cf4c3d30ea79
+
+
 ```
 the video file saved into: /var/folders/xv/d1zbl5b50p58ttlb7bh655340000gn/T/tmphsmt6somlfgw_496.mp4
 ```
+
+
 
 
 ## <span id="image_caption">image_caption</span>
