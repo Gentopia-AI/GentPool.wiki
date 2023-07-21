@@ -14,11 +14,9 @@ A list of tools available
 | [text_to_image](#text_to_image) | Generate images based on input prompts | No |
 | [text_to_video](#text_to_video) | Generate videos based on input prompts | No |
 | [image_caption](#image_caption) | Generate a caption for a given image | No |
-| [speech_to_text](#speech_to_text) | Transcribe a speech audio into texts | No |
 | [image_to_text](#image_to_text) | Generate a prompt for StableDiffusion that matches the input image | No |
 | [search_doc](#search_doc) | search for the most relevant text chunk in a document | No |
 | [shell](#shell) | Execute bash commands and returns the output | No |
-| [summarize](#summarize) | Summarize a long text | No |
 | [get_today_weather](#get_today_weather) | Get the current weather information for a given location | [Yes](https://www.weatherapi.com/) |
 | [get_future_weather](#get_today_weather) | Get the weather information in the upcoming days for a given location | [Yes](https://www.weatherapi.com/) |
 | [web_page](#web_page) | Get web content from a given url | No |
