@@ -81,10 +81,10 @@ Attention for transformer
 **Location:** [code_interpreter.PythonCodeInterpreter](https://github.com/Gentopia-AI/Gentopia/blob/4589daa16036d1fc72e24f50ccd1970f250be575/gentopia/tools/code_interpreter.py#L32)
 
 **Example:** `PythonCodeInterpreter()._run("import os\nprint(\"helloworld\")")`
-···
+```
 helloworld
 Code executed successfully.
-···
+```
 
 
 ## <span id="write_file">write_file</span>
