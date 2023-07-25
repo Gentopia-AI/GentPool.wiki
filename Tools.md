@@ -2,7 +2,7 @@ A list of built-in tools available
 
 ***
 
-| Tool | Description | Use API KEY ? |
+| Tool Name | Description | Use API KEY ? |
 |---|---|---|
 | [arxiv_search](#arxiv_search) | Search 3 most relevant research papers from arxiv.org | No |
 | [calculator](#calculator) | Solve arithmetic calculations and return a number | No |
